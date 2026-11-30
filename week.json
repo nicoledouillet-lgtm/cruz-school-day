@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "weekOf": "2026-11-30",
   "deck": "https://docs.google.com/presentation/d/1GQt0iGI3QhW-ngbqv3EPwsAKMKzcJmMRqN5BW448FMg/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -590,6 +590,11 @@
       "text": "Piano",
       "adult": true,
       "note": "Same evening as the gingerbread night — check with a grown-up that piano is still on."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "A Christmas Carol field trip",
+      "note": "Diamond Team field trip during the school day."
     },
     {
       "date": "2026-12-03",
@@ -2597,6 +2602,55 @@
       "dueDate": "2026-12-01",
       "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
       "note": "Due by Tuesday 12/1 — the first day back after Thanksgiving break is Monday."
+    },
+    {
+      "id": "ela-noredink-runons",
+      "date": "2026-11-30",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "NoRedInk: Quickwrite, Practice & Quiz on Correcting Run-Ons",
+      "dueDate": "2026-12-06",
+      "note": "Due by Sunday evening."
+    },
+    {
+      "id": "math6h-p316",
+      "date": "2026-11-30",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Math book p.316 & 317, then check your answers in Google Classroom",
+      "link": "https://classroom.google.com/u/3/c/ODc1MTQ3MTUxNjEw"
+    },
+    {
+      "id": "sci-powerschool-owe-1130",
+      "date": "2026-11-30",
+      "cls": "Science",
+      "teacher": "Mrs. Vocke",
+      "period": 2,
+      "text": "Check PowerSchool. Do you owe Mrs. Vocke any work? If you do, finish it"
+    },
+    {
+      "id": "ss-ai-essay-full",
+      "date": "2026-11-30",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "AI Argument Essay — edit, revise and improve it, then turn it in on Google Classroom",
+      "dueDate": "2026-12-01",
+      "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
+      "note": "Due tomorrow, Tuesday 12/1."
+    },
+    {
+      "id": "ss-ai-essay-full",
+      "date": "2026-12-01",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "AI Argument Essay — turn it in on Google Classroom",
+      "dueDate": "2026-12-01",
+      "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
+      "note": "It was due today. Only if you haven't turned it in yet — do it tonight."
     }
   ],
   "quizzes": [
@@ -2742,9 +2796,14 @@
       "note": "Ms. Rivera's Friday homework note and this week's deck calendar both say Tue 11/24."
     },
     {
-      "date": "2026-12-02",
-      "text": "Social Studies — AI essay due",
-      "note": "Last week's deck calendar says Wed 12/2, but Mr. Fleming's homework note says due by Tue 12/1 — aim for Tuesday. The new week's deck calendar doesn't list it at all yet."
+      "date": "2026-12-01",
+      "text": "Social Studies — AI Argument Essay due",
+      "note": "Mr. Fleming's homework notes say Tue 12/1. Last week's deck calendar had said Wed 12/2; this week's December calendar doesn't list it."
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Spanish — Writing Quiz with Profe Zeiner",
+      "note": "From the team deck's December calendar."
     }
   ],
   "running": [],
