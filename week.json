@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "weekOf": "2026-11-30",
   "deck": "https://docs.google.com/presentation/d/1GQt0iGI3QhW-ngbqv3EPwsAKMKzcJmMRqN5BW448FMg/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -594,14 +594,7 @@
     {
       "date": "2026-12-03",
       "text": "A Christmas Carol field trip",
-      "note": "Diamond Team field trip during the school day."
-    },
-    {
-      "date": "2026-12-03",
-      "time": "15:00",
-      "until": "16:00",
-      "text": "6th Dimension",
-      "note": "6th grade choir."
+      "note": "Diamond Team field trip during the school day. No 6th Dimension after school today — it's come off the calendar."
     },
     {
       "date": "2026-12-03",
@@ -2697,6 +2690,33 @@
       "text": "Finish your CC Sketch",
       "dueDate": "2026-12-04",
       "note": "The deck just says “CC Sketch” — probably for A Christmas Carol. Ask Ms. Metsack if you're not sure which sketch."
+    },
+    {
+      "id": "math6h-p350",
+      "date": "2026-12-02",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Math book p.350, then check your answers",
+      "link": "https://classroom.google.com/u/3/c/ODc1MTQ3MTUxNjEw"
+    },
+    {
+      "id": "math6h-catchup-1203",
+      "date": "2026-12-03",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Finish yesterday's math homework (p.350) if it isn't done, and catch up on any missing math work",
+      "note": "Field trip day, so no new math tonight."
+    },
+    {
+      "id": "math6h-classwork-1204",
+      "date": "2026-12-04",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Finish your math classwork",
+      "note": "Only if you didn't finish it in class."
     }
   ],
   "quizzes": [
