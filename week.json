@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04",
-  "weekOf": "2026-11-30",
-  "deck": "https://docs.google.com/presentation/d/1GQt0iGI3QhW-ngbqv3EPwsAKMKzcJmMRqN5BW448FMg/edit",
+  "updated": "2026-12-07",
+  "weekOf": "2026-12-07",
+  "deck": "https://docs.google.com/presentation/d/1JVrG3633rI0yPO5_SySYbUvZGtVQy-Fc8-xNP1heNJ0/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
   "deckSlides": {
     "2026-09-21": "https://docs.google.com/presentation/d/1vzAYekq-UfZUA9mEe9ppIk9NY76oqlrj_5BEm0qSiqA/preview?slide=id.g3fa20da4644_0_6",
@@ -649,6 +649,53 @@
       "date": "2026-12-11",
       "text": "PJ Day",
       "note": "Diamond Team PJ Day — you can wear pajamas to school."
+    },
+    {
+      "date": "2026-12-14",
+      "time": "15:00",
+      "until": "16:00",
+      "text": "6th Dimension",
+      "note": "6th grade choir."
+    },
+    {
+      "date": "2026-12-15",
+      "time": "19:00",
+      "text": "Band concert",
+      "adult": true,
+      "note": "The family calendar has a band concert at 7pm. Check with a grown-up that it's yours and what to wear, and bring your trumpet."
+    },
+    {
+      "date": "2026-12-16",
+      "time": "06:20",
+      "text": "Teeth appointment",
+      "adult": true,
+      "note": "Early, at 6:20am, before school. A grown-up is taking you."
+    },
+    {
+      "date": "2026-12-16",
+      "time": "19:00",
+      "until": "20:00",
+      "text": "Piano"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "14:30",
+      "text": "Early pick-up",
+      "adult": true,
+      "note": "A grown-up is picking you up early from school at 2:30. Check with them whether you're still going to 6th Dimension."
+    },
+    {
+      "date": "2026-12-17",
+      "time": "15:00",
+      "until": "16:00",
+      "text": "6th Dimension",
+      "note": "6th grade choir. You're being picked up early today, so check with a grown-up whether it's still on for you."
+    },
+    {
+      "date": "2026-12-17",
+      "time": "17:30",
+      "until": "18:30",
+      "text": "Squash"
     }
   ],
   "items": [
@@ -2786,6 +2833,52 @@
       "text": "Finish your CC Sketch and pass it in",
       "dueDate": "2026-12-04",
       "note": "It was due today. If you didn't pass it in, finish it and hand it to Ms. Metsack as soon as you can."
+    },
+    {
+      "id": "ela-scrooge-fezziwig",
+      "date": "2026-12-07",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Finish the Scrooge vs. Fezziwig sheet",
+      "note": "The slide also lists a rating scale and questions, but that one is for other periods, not period 7."
+    },
+    {
+      "id": "ss-socratic-prep",
+      "date": "2026-12-07",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Prepare talking points and thought-provoking questions on your TAN Socratic Seminar Notes page",
+      "dueDate": "2026-12-08",
+      "note": "The Socratic Seminar (AI in Schools) is tomorrow in class."
+    },
+    {
+      "id": "ss-hei-vocab-study",
+      "date": "2026-12-09",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Study for the HEI Vocabulary Quiz — the study strategies are linked in the deck",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "id": "ss-hei-vocab-study",
+      "date": "2026-12-10",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Study for the HEI Vocabulary Quiz — the study strategies are linked in the deck",
+      "dueDate": "2026-12-18"
+    },
+    {
+      "id": "ss-hei-vocab-study",
+      "date": "2026-12-11",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Study for the HEI Vocabulary Quiz — the study strategies are linked in the deck",
+      "dueDate": "2026-12-18"
     }
   ],
   "quizzes": [
@@ -2941,9 +3034,19 @@
       "note": "From the team deck's December calendar."
     },
     {
+      "date": "2026-12-10",
+      "text": "ELA — IAB",
+      "note": "New on this week's deck calendar: it lists the ELA IAB on Thu 12/10 and Fri 12/11."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "ELA — IAB",
+      "note": "New on this week's deck calendar: it lists the ELA IAB on Thu 12/10 and Fri 12/11."
+    },
+    {
       "date": "2026-12-18",
       "text": "Social Studies — HEI Vocab Quiz",
-      "note": "From the team deck's December calendar."
+      "note": "On the team deck's December calendar, and Mr. Fleming's homework notes say Friday 12/18 too."
     },
     {
       "date": "2026-12-21",
@@ -3009,7 +3112,7 @@
     {
       "tag": "HW",
       "name": "Diamond HW Calendar, this week",
-      "url": "https://docs.google.com/presentation/d/1GQt0iGI3QhW-ngbqv3EPwsAKMKzcJmMRqN5BW448FMg/edit"
+      "url": "https://docs.google.com/presentation/d/1JVrG3633rI0yPO5_SySYbUvZGtVQy-Fc8-xNP1heNJ0/edit"
     },
     {
       "tag": "ALL",
