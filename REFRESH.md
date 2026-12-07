@@ -67,6 +67,10 @@ change his day. Confirmed by Nicole, leave out:
 - Nicole's and Liana's travel and appointments
 - trash night; that's Nicole's
 - "Girl Scouts" — not Cruz's
+- "Sharks" anything (e.g. "Sharks pizza party") — Luca's swim team
+
+Also his, confirmed by Nicole: "Kids Parkour Lvl. 3 & 4" (first seen Tue
+12/8, 5–6pm, Manchester) is Cruz's. Title it "Parkour".
 
 Some unprefixed events **are** his, confirmed by Nicole:
 
