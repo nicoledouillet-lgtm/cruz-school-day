@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "weekOf": "2026-12-07",
   "deck": "https://docs.google.com/presentation/d/1JVrG3633rI0yPO5_SySYbUvZGtVQy-Fc8-xNP1heNJ0/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -2862,6 +2862,34 @@
       "note": "The Socratic Seminar (AI in Schools) is tomorrow in class."
     },
     {
+      "id": "math6h-iready-1207",
+      "date": "2026-12-07",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "GRADED iReady lesson",
+      "note": "Ms. Rivera added this to Monday's slide after the last update. The deck doesn't name the lesson — check iReady for what's assigned."
+    },
+    {
+      "id": "ela-song-slides",
+      "date": "2026-12-08",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Finish Song Slides (4) — stop at the short story “The Old Man & His Grandson”",
+      "note": "Don't go past that story."
+    },
+    {
+      "id": "math6h-p353",
+      "date": "2026-12-08",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Math book p.353 & 354, then check your answers",
+      "link": "https://classroom.google.com/u/3/c/ODc1MTQ3MTUxNjEw",
+      "note": "Lesson 15 & 16 Quiz is Tue 12/15."
+    },
+    {
       "id": "ss-hei-vocab-study",
       "date": "2026-12-09",
       "cls": "Social Studies",
@@ -3052,6 +3080,11 @@
       "note": "New on this week's deck calendar: it lists the ELA IAB on Thu 12/10 and Fri 12/11."
     },
     {
+      "date": "2026-12-15",
+      "text": "Math 6H — Lesson 15 & 16 Quiz",
+      "note": "New on this week's deck calendar. Next week's deck copy doesn't list it yet."
+    },
+    {
       "date": "2026-12-18",
       "text": "Social Studies — HEI Vocab Quiz",
       "note": "On the team deck's December calendar, and Mr. Fleming's homework notes say Friday 12/18 too."
@@ -3070,6 +3103,11 @@
       "date": "2026-12-23",
       "text": "iReady Diagnostic",
       "note": "The team deck's December calendar lists it Mon 12/21 to Wed 12/23."
+    },
+    {
+      "date": "2027-01-15",
+      "text": "Science — Unit 2 Assessment",
+      "note": "From the “looking ahead” line on this week's deck calendar."
     }
   ],
   "running": [],
