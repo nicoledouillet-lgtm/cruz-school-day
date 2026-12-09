@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "weekOf": "2026-12-07",
   "deck": "https://docs.google.com/presentation/d/1JVrG3633rI0yPO5_SySYbUvZGtVQy-Fc8-xNP1heNJ0/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -636,9 +636,17 @@
     },
     {
       "date": "2026-12-09",
-      "time": "19:00",
-      "until": "20:00",
-      "text": "Piano"
+      "time": "16:00",
+      "until": "18:00",
+      "text": "Play date",
+      "note": "Piano is straight after, at 6:00."
+    },
+    {
+      "date": "2026-12-09",
+      "time": "18:00",
+      "until": "19:00",
+      "text": "Piano",
+      "note": "An hour earlier than usual tonight — 6:00, not 7:00."
     },
     {
       "date": "2026-12-10",
@@ -2890,6 +2898,43 @@
       "note": "Lesson 15 & 16 Quiz is Tue 12/15."
     },
     {
+      "id": "ela-song-theme-1209",
+      "date": "2026-12-09",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Submit Theme in Song Slides on Google Classroom",
+      "link": "https://classroom.google.com/u/3/c/ODc2NTg4NTA0Nzkx",
+      "note": "This is the classwork from Tuesday."
+    },
+    {
+      "id": "ela-childrens-book-theme-chart",
+      "date": "2026-12-09",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Turn in the theme chart for Children's Book Theme"
+    },
+    {
+      "id": "math6h-p362",
+      "date": "2026-12-09",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Math book p.362 & 363, then check your answers in Google Classroom",
+      "link": "https://classroom.google.com/u/3/c/ODc1MTQ3MTUxNjEw",
+      "note": "Lesson 15 & 16 Quiz is Tue 12/15."
+    },
+    {
+      "id": "sci-glowstick-cer",
+      "date": "2026-12-10",
+      "cls": "Science",
+      "teacher": "Mrs. Vocke",
+      "period": 2,
+      "text": "Finish the final draft of your glow stick lab CER on the Google Doc",
+      "link": "https://classroom.google.com/u/3/c/ODc1NzYyNDMzMzM0"
+    },
+    {
       "id": "ss-hei-vocab-study",
       "date": "2026-12-09",
       "cls": "Social Studies",
@@ -2905,7 +2950,9 @@
       "teacher": "Mr. Fleming",
       "period": 5,
       "text": "Study for the HEI Vocabulary Quiz — the study strategies are linked in the deck",
-      "dueDate": "2026-12-18"
+      "dueDate": "2026-12-18",
+      "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
+      "note": "There's a practice test on Google Classroom — it's not for a grade."
     },
     {
       "id": "ss-hei-vocab-study",
@@ -2914,7 +2961,9 @@
       "teacher": "Mr. Fleming",
       "period": 5,
       "text": "Study for the HEI Vocabulary Quiz — the study strategies are linked in the deck",
-      "dueDate": "2026-12-18"
+      "dueDate": "2026-12-18",
+      "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
+      "note": "There's a practice test on Google Classroom — it's not for a grade."
     }
   ],
   "quizzes": [
