@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "weekOf": "2026-12-07",
   "deck": "https://docs.google.com/presentation/d/1JVrG3633rI0yPO5_SySYbUvZGtVQy-Fc8-xNP1heNJ0/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -665,6 +665,11 @@
       "date": "2026-12-11",
       "text": "PJ Day",
       "note": "Diamond Team PJ Day — you can wear pajamas to school."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Spirit Week starts",
+      "note": "From the team's Important Dates. Listen out at school for what each day's theme is."
     },
     {
       "date": "2026-12-14",
@@ -2935,6 +2940,34 @@
       "link": "https://classroom.google.com/u/3/c/ODc1NzYyNDMzMzM0"
     },
     {
+      "id": "math6h-iready-rate-1210",
+      "date": "2026-12-10",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "iReady Teacher Assigned lesson: Practice Rate Concepts",
+      "note": "Lesson 15 & 16 Quiz is Tue 12/15."
+    },
+    {
+      "id": "ela-song-theme-1209",
+      "date": "2026-12-10",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Submit Theme in Song Slides on Google Classroom",
+      "link": "https://classroom.google.com/u/3/c/ODc2NTg4NTA0Nzkx",
+      "note": "Still on Thursday's slide. Skip it if you've already submitted it."
+    },
+    {
+      "id": "ela-childrens-book-theme-chart",
+      "date": "2026-12-10",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Turn in the theme chart for Children's Book Theme",
+      "note": "Still on Thursday's slide. Skip it if you've already turned it in."
+    },
+    {
       "id": "ss-hei-vocab-study",
       "date": "2026-12-09",
       "cls": "Social Studies",
@@ -3121,12 +3154,12 @@
     {
       "date": "2026-12-10",
       "text": "ELA — IAB",
-      "note": "New on this week's deck calendar: it lists the ELA IAB on Thu 12/10 and Fri 12/11."
+      "note": "This week's deck calendar lists the ELA IAB on Thu 12/10 and Fri 12/11. Next week's deck copy doesn't show it at all — check with Ms. Metsack."
     },
     {
       "date": "2026-12-11",
       "text": "ELA — IAB",
-      "note": "New on this week's deck calendar: it lists the ELA IAB on Thu 12/10 and Fri 12/11."
+      "note": "This week's deck calendar lists the ELA IAB on Thu 12/10 and Fri 12/11. Next week's deck copy doesn't show it at all — check with Ms. Metsack."
     },
     {
       "date": "2026-12-15",
