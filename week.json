@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "weekOf": "2026-12-07",
   "deck": "https://docs.google.com/presentation/d/1JVrG3633rI0yPO5_SySYbUvZGtVQy-Fc8-xNP1heNJ0/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -2997,6 +2997,44 @@
       "dueDate": "2026-12-18",
       "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
       "note": "There's a practice test on Google Classroom — it's not for a grade."
+    },
+    {
+      "id": "math6h-review-1211",
+      "date": "2026-12-11",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Catch up on any missing math work, and review the concepts and skills from Lessons 12–16 you find hardest",
+      "note": "The Lesson 15 & 16 Quiz is Tuesday 12/15 — study over the weekend."
+    },
+    {
+      "id": "sci-glowstick-cer",
+      "date": "2026-12-11",
+      "cls": "Science",
+      "teacher": "Mrs. Vocke",
+      "period": 2,
+      "text": "Finish the final draft of your glow stick lab CER on the Google Doc",
+      "link": "https://classroom.google.com/u/3/c/ODc1NzYyNDMzMzM0",
+      "note": "Still on Friday's slide. Skip it if it's already done."
+    },
+    {
+      "id": "ela-song-theme-1209",
+      "date": "2026-12-11",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Submit Theme in Song Slides on Google Classroom",
+      "link": "https://classroom.google.com/u/3/c/ODc2NTg4NTA0Nzkx",
+      "note": "Still on Friday's slide. Skip it if you've already submitted it."
+    },
+    {
+      "id": "ela-childrens-book-theme-chart",
+      "date": "2026-12-11",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Turn in the theme chart for Children's Book Theme",
+      "note": "Still on Friday's slide. Skip it if you've already turned it in."
     }
   ],
   "quizzes": [
