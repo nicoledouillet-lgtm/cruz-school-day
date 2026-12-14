@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11",
-  "weekOf": "2026-12-07",
-  "deck": "https://docs.google.com/presentation/d/1JVrG3633rI0yPO5_SySYbUvZGtVQy-Fc8-xNP1heNJ0/edit",
+  "updated": "2026-12-14",
+  "weekOf": "2026-12-14",
+  "deck": "https://docs.google.com/presentation/d/1pydxwt8u5i2f3IClUt1LlyJgfX4EnPxLivy1a-yUfg8/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
   "deckSlides": {
     "2026-09-21": "https://docs.google.com/presentation/d/1vzAYekq-UfZUA9mEe9ppIk9NY76oqlrj_5BEm0qSiqA/preview?slide=id.g3fa20da4644_0_6",
@@ -32,6 +32,10 @@
     ],
     "Pickleball": [
       "Paddle"
+    ],
+    "Squash box match": [
+      "Squash racquet",
+      "Goggles"
     ]
   },
   "schedule": {
@@ -667,6 +671,13 @@
       "note": "Diamond Team PJ Day — you can wear pajamas to school."
     },
     {
+      "date": "2026-12-13",
+      "time": "14:00",
+      "until": "15:00",
+      "text": "Squash box match",
+      "note": "Box league match against Ellie."
+    },
+    {
       "date": "2026-12-14",
       "text": "Spirit Week starts",
       "note": "From the team's Important Dates. Listen out at school for what each day's theme is."
@@ -677,6 +688,13 @@
       "until": "16:00",
       "text": "6th Dimension",
       "note": "6th grade choir."
+    },
+    {
+      "date": "2026-12-14",
+      "time": "18:00",
+      "until": "19:00",
+      "text": "Squash box match",
+      "note": "Box league match. Your math worksheet is due tomorrow, so try to get it done before you go."
     },
     {
       "date": "2026-12-15",
@@ -3035,6 +3053,26 @@
       "period": 7,
       "text": "Turn in the theme chart for Children's Book Theme",
       "note": "Still on Friday's slide. Skip it if you've already turned it in."
+    },
+    {
+      "id": "math6h-ws-1214",
+      "date": "2026-12-14",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Worksheet — and get ready for tomorrow's Lesson 15 & 16 Quiz",
+      "dueDate": "2026-12-15",
+      "note": "The Lesson 15 & 16 Quiz is tomorrow, Tue 12/15."
+    },
+    {
+      "id": "sci-powerschool-owe-1214",
+      "date": "2026-12-14",
+      "cls": "Science",
+      "teacher": "Mrs. Vocke",
+      "period": 2,
+      "text": "Check PowerSchool. Do you owe Mrs. Vocke any checkpoints, or the final draft of your glow stick CER? If you do, finish it",
+      "dueDate": "2026-12-18",
+      "note": "The deadline for missing science work is Friday."
     }
   ],
   "quizzes": [
@@ -3202,12 +3240,17 @@
     {
       "date": "2026-12-15",
       "text": "Math 6H — Lesson 15 & 16 Quiz",
-      "note": "New on this week's deck calendar. Next week's deck copy doesn't list it yet."
+      "note": "Confirmed — both decks' calendars and Ms. Rivera's Monday homework note say Tue 12/15."
     },
     {
       "date": "2026-12-18",
       "text": "Social Studies — HEI Vocab Quiz",
       "note": "On the team deck's December calendar, and Mr. Fleming's homework notes say Friday 12/18 too."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Spanish — Telling time quiz with Profe Zeiner",
+      "note": "New on this week's deck calendar. The World Language homework calendar has nothing for December yet."
     },
     {
       "date": "2026-12-21",
@@ -3278,7 +3321,7 @@
     {
       "tag": "HW",
       "name": "Diamond HW Calendar, this week",
-      "url": "https://docs.google.com/presentation/d/1JVrG3633rI0yPO5_SySYbUvZGtVQy-Fc8-xNP1heNJ0/edit"
+      "url": "https://docs.google.com/presentation/d/1pydxwt8u5i2f3IClUt1LlyJgfX4EnPxLivy1a-yUfg8/edit"
     },
     {
       "tag": "ALL",
