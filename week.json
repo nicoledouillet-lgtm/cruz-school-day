@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "weekOf": "2026-12-14",
   "deck": "https://docs.google.com/presentation/d/1pydxwt8u5i2f3IClUt1LlyJgfX4EnPxLivy1a-yUfg8/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -735,6 +735,19 @@
       "time": "17:30",
       "until": "18:30",
       "text": "Squash"
+    },
+    {
+      "date": "2026-12-21",
+      "time": "15:00",
+      "until": "16:00",
+      "text": "6th Dimension",
+      "note": "6th grade choir."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "19:00",
+      "until": "20:00",
+      "text": "Piano"
     }
   ],
   "items": [
@@ -3073,6 +3086,80 @@
       "text": "Check PowerSchool. Do you owe Mrs. Vocke any checkpoints, or the final draft of your glow stick CER? If you do, finish it",
       "dueDate": "2026-12-18",
       "note": "The deadline for missing science work is Friday."
+    },
+    {
+      "id": "ss-hei-vocab-study",
+      "date": "2026-12-14",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Study for the HEI Vocabulary Quiz — the study strategies are linked in the deck",
+      "dueDate": "2026-12-18",
+      "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
+      "note": "There's a practice test on Google Classroom — it's not for a grade."
+    },
+    {
+      "id": "ela-theme-brackets-1215",
+      "date": "2026-12-15",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Finish the Theme Evidence Brackets",
+      "dueDate": "2026-12-16",
+      "note": "Only if you didn't finish them in class. You need them for Step 2 tomorrow."
+    },
+    {
+      "id": "math6h-missing-0108",
+      "date": "2026-12-15",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Finish and turn in any missing math work — Ms. Rivera emailed about the online work",
+      "dueDate": "2027-01-08",
+      "note": "Only if you owe Ms. Rivera something."
+    },
+    {
+      "id": "sci-powerschool-owe-1214",
+      "date": "2026-12-15",
+      "cls": "Science",
+      "teacher": "Mrs. Vocke",
+      "period": 2,
+      "text": "Check PowerSchool. Do you owe Mrs. Vocke any checkpoints, or the final draft of your glow stick CER? If you do, finish it",
+      "dueDate": "2026-12-18",
+      "note": "The deadline for missing science work is Friday."
+    },
+    {
+      "id": "ss-hei-vocab-study",
+      "date": "2026-12-15",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Study for the HEI Vocabulary Quiz — the study strategies are linked in the deck",
+      "dueDate": "2026-12-18",
+      "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
+      "note": "There's a practice test on Google Classroom — it's not for a grade."
+    },
+    {
+      "id": "ss-hei-vocab-study",
+      "date": "2026-12-16",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Study for the HEI Vocabulary Quiz — the study strategies are linked in the deck",
+      "dueDate": "2026-12-18",
+      "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
+      "note": "There's a practice test on Google Classroom — it's not for a grade."
+    },
+    {
+      "id": "ss-hei-vocab-study",
+      "date": "2026-12-17",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Study for the HEI Vocabulary Quiz — it's tomorrow. The study strategies are linked in the deck",
+      "dueDate": "2026-12-18",
+      "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
+      "note": "There's a practice test on Google Classroom — it's not for a grade."
     }
   ],
   "quizzes": [
@@ -3250,7 +3337,7 @@
     {
       "date": "2026-12-18",
       "text": "Spanish — Telling time quiz with Profe Zeiner",
-      "note": "New on this week's deck calendar. The World Language homework calendar has nothing for December yet."
+      "note": "Next week's deck calls it a partner quiz. The World Language homework calendar has nothing for December yet."
     },
     {
       "date": "2026-12-21",
@@ -3268,9 +3355,29 @@
       "note": "The team deck's December calendar lists it Mon 12/21 to Wed 12/23."
     },
     {
+      "date": "2027-01-08",
+      "text": "Spanish — Interpretive Reading IPA with Profe Zeiner",
+      "note": "From the team deck's January calendar."
+    },
+    {
+      "date": "2027-01-12",
+      "text": "Spanish — Interpersonal Speaking IPA with Profe Zeiner",
+      "note": "The team deck's January calendar lists it Tue 1/12 and Wed 1/13 — probably spread over the two days."
+    },
+    {
+      "date": "2027-01-13",
+      "text": "Spanish — Interpersonal Speaking IPA with Profe Zeiner",
+      "note": "The team deck's January calendar lists it Tue 1/12 and Wed 1/13 — probably spread over the two days."
+    },
+    {
+      "date": "2027-01-14",
+      "text": "Spanish — Presentational Writing IPA with Profe Zeiner",
+      "note": "From the team deck's January calendar."
+    },
+    {
       "date": "2027-01-15",
       "text": "Science — Unit 2 Assessment",
-      "note": "From the “looking ahead” line on this week's deck calendar."
+      "note": "From the “looking ahead” line on the week-of-12/7 deck. The January calendar in the week-of-12/21 deck leaves 1/15 blank, so check with Mrs. Vocke."
     }
   ],
   "running": [],
