@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "weekOf": "2026-12-14",
   "deck": "https://docs.google.com/presentation/d/1pydxwt8u5i2f3IClUt1LlyJgfX4EnPxLivy1a-yUfg8/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -729,12 +729,6 @@
       "until": "16:00",
       "text": "6th Dimension",
       "note": "6th grade choir. You're being picked up early today, so check with a grown-up whether it's still on for you."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "17:30",
-      "until": "18:30",
-      "text": "Squash"
     },
     {
       "date": "2026-12-21",
@@ -3149,6 +3143,52 @@
       "dueDate": "2026-12-18",
       "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
       "note": "There's a practice test on Google Classroom — it's not for a grade."
+    },
+    {
+      "id": "ela-theme-statement-1216",
+      "date": "2026-12-16",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Pick your theme statement and 2 supporting quotes",
+      "dueDate": "2026-12-17",
+      "note": "You need them for drafting in class tomorrow."
+    },
+    {
+      "id": "math6h-purple-packet-1216",
+      "date": "2026-12-16",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Complete the last page of the purple mini packet (the 2nd page — front and back)"
+    },
+    {
+      "id": "sci-gold-p12-13",
+      "date": "2026-12-16",
+      "cls": "Science",
+      "teacher": "Mrs. Vocke",
+      "period": 2,
+      "text": "Finish gold packet pages 12 & 13 (heat transfer notes)",
+      "note": "Only if you didn't finish them in class."
+    },
+    {
+      "id": "sci-powerschool-owe-1214",
+      "date": "2026-12-16",
+      "cls": "Science",
+      "teacher": "Mrs. Vocke",
+      "period": 2,
+      "text": "Check PowerSchool. Do you owe Mrs. Vocke any checkpoints, or the final draft of your glow stick CER? If you do, finish it",
+      "dueDate": "2026-12-18",
+      "note": "The deadline for missing science work is Friday."
+    },
+    {
+      "id": "math6h-headphones-1221",
+      "date": "2026-12-18",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Put headphones in your bag for Monday — it's iReady in math all next week",
+      "dueDate": "2026-12-21"
     },
     {
       "id": "ss-hei-vocab-study",
