@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "weekOf": "2026-12-14",
   "deck": "https://docs.google.com/presentation/d/1pydxwt8u5i2f3IClUt1LlyJgfX4EnPxLivy1a-yUfg8/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -742,6 +742,14 @@
       "time": "19:00",
       "until": "20:00",
       "text": "Piano"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "17:30",
+      "until": "18:30",
+      "text": "Squash",
+      "adult": true,
+      "note": "It's Christmas Eve and there's no school — squash is still on the calendar, but check with a grown-up that it's really on."
     }
   ],
   "items": [
@@ -3200,6 +3208,24 @@
       "dueDate": "2026-12-18",
       "link": "https://classroom.google.com/u/3/c/ODE5OTc1NDM3OTMy",
       "note": "There's a practice test on Google Classroom — it's not for a grade."
+    },
+    {
+      "id": "math6h-percents-1217",
+      "date": "2026-12-17",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Finish the classwork (Intro to Percents), then correct it with the answer key"
+    },
+    {
+      "id": "sci-powerschool-owe-1214",
+      "date": "2026-12-17",
+      "cls": "Science",
+      "teacher": "Mrs. Vocke",
+      "period": 2,
+      "text": "Check PowerSchool. Do you owe Mrs. Vocke any checkpoints, or the final draft of your glow stick CER? If you do, finish it",
+      "dueDate": "2026-12-18",
+      "note": "The deadline for missing science work is tomorrow."
     }
   ],
   "quizzes": [
