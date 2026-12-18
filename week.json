@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "weekOf": "2026-12-14",
   "deck": "https://docs.google.com/presentation/d/1pydxwt8u5i2f3IClUt1LlyJgfX4EnPxLivy1a-yUfg8/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -742,6 +742,13 @@
       "time": "19:00",
       "until": "20:00",
       "text": "Piano"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "10:00",
+      "until": "12:00",
+      "text": "Cookies at Nana J's",
+      "note": "No school today — it's Christmas Eve."
     },
     {
       "date": "2026-12-24",
@@ -3195,8 +3202,47 @@
       "cls": "Math 6H",
       "teacher": "Ms. Rivera",
       "period": 4,
-      "text": "Put headphones in your bag for Monday — it's iReady in math all next week",
+      "text": "Put headphones in your bag for Monday — it's iReady in math all next week. Catch up on any missing math work too",
       "dueDate": "2026-12-21"
+    },
+    {
+      "id": "ela-theme-paragraph",
+      "date": "2026-12-17",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Keep working on your theme paragraph",
+      "dueDate": "2026-12-21",
+      "note": "Ms. Metsack added this to Thursday's slide after the last update. It's due on Google Classroom by Monday's class."
+    },
+    {
+      "id": "ela-theme-paragraph",
+      "date": "2026-12-18",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Finish your theme paragraph and submit it on Google Classroom — reread it and check the rubric before you turn it in",
+      "dueDate": "2026-12-21",
+      "link": "https://classroom.google.com/u/3/c/ODc2NTg4NTA0Nzkx",
+      "note": "Due by Monday's class."
+    },
+    {
+      "id": "math6h-conversions-1221",
+      "date": "2026-12-21",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Review conversions, and catch up on any missing math work",
+      "note": "iReady Diagnostic in math all week — keep your headphones in your bag."
+    },
+    {
+      "id": "math6h-conversions-1221",
+      "date": "2026-12-22",
+      "cls": "Math 6H",
+      "teacher": "Ms. Rivera",
+      "period": 4,
+      "text": "Review conversions, and catch up on any missing math work",
+      "note": "iReady Diagnostic in math all week — keep your headphones in your bag."
     },
     {
       "id": "ss-hei-vocab-study",
