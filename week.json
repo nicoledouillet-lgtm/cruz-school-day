@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18",
-  "weekOf": "2026-12-14",
-  "deck": "https://docs.google.com/presentation/d/1pydxwt8u5i2f3IClUt1LlyJgfX4EnPxLivy1a-yUfg8/edit",
+  "updated": "2026-12-21",
+  "weekOf": "2026-12-21",
+  "deck": "https://docs.google.com/presentation/d/1apK1uKENDDn209ybVeyD5kVKXgQOi6bYcJ5vLuixQHE/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
   "deckSlides": {
     "2026-09-21": "https://docs.google.com/presentation/d/1vzAYekq-UfZUA9mEe9ppIk9NY76oqlrj_5BEm0qSiqA/preview?slide=id.g3fa20da4644_0_6",
@@ -731,11 +731,26 @@
       "note": "6th grade choir. You're being picked up early today, so check with a grown-up whether it's still on for you."
     },
     {
+      "date": "2026-12-20",
+      "time": "13:00",
+      "until": "13:45",
+      "text": "Squash",
+      "note": "Sunday squash."
+    },
+    {
       "date": "2026-12-21",
       "time": "15:00",
       "until": "16:00",
       "text": "6th Dimension",
       "note": "6th grade choir."
+    },
+    {
+      "date": "2026-12-21",
+      "time": "16:00",
+      "until": "17:00",
+      "text": "Squash box match",
+      "adult": true,
+      "note": "Box league match against Harris. It starts right when 6th Dimension ends, so check with a grown-up how you're getting there."
     },
     {
       "date": "2026-12-23",
@@ -757,6 +772,20 @@
       "text": "Squash",
       "adult": true,
       "note": "It's Christmas Eve and there's no school — squash is still on the calendar, but check with a grown-up that it's really on."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:00",
+      "until": "20:00",
+      "text": "Piano"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "17:30",
+      "until": "18:30",
+      "text": "Squash",
+      "adult": true,
+      "note": "It's New Year's Eve and there's no school — squash is still on the calendar, but check with a grown-up that it's really on."
     }
   ],
   "items": [
@@ -3245,6 +3274,34 @@
       "note": "iReady Diagnostic in math all week — keep your headphones in your bag."
     },
     {
+      "id": "ela-krampus-1221",
+      "date": "2026-12-21",
+      "cls": "ELA",
+      "teacher": "Ms. Metsack",
+      "period": 7,
+      "text": "Finish “The Krampus Legend” article & questions"
+    },
+    {
+      "id": "ss-food-waste-buckets",
+      "date": "2026-12-21",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Finish the buckets / main arguments classwork for Food Waste Nation",
+      "dueDate": "2026-12-22",
+      "note": "It's a graded assignment in PowerSchool."
+    },
+    {
+      "id": "ss-food-waste-buckets",
+      "date": "2026-12-22",
+      "cls": "Social Studies",
+      "teacher": "Mr. Fleming",
+      "period": 5,
+      "text": "Finish the buckets / main arguments classwork for Food Waste Nation",
+      "dueDate": "2026-12-22",
+      "note": "It was due today and it's graded. Only if you haven't turned it in yet — do it tonight."
+    },
+    {
       "id": "ss-hei-vocab-study",
       "date": "2026-12-17",
       "cls": "Social Studies",
@@ -3439,7 +3496,7 @@
     {
       "date": "2026-12-15",
       "text": "Math 6H — Lesson 15 & 16 Quiz",
-      "note": "Confirmed — both decks' calendars and Ms. Rivera's Monday homework note say Tue 12/15."
+      "note": "The week-of-12/14 deck and Ms. Rivera's Monday homework note say Tue 12/15. The week-of-12/21 deck's December calendar has since dropped it."
     },
     {
       "date": "2026-12-18",
@@ -3540,7 +3597,7 @@
     {
       "tag": "HW",
       "name": "Diamond HW Calendar, this week",
-      "url": "https://docs.google.com/presentation/d/1pydxwt8u5i2f3IClUt1LlyJgfX4EnPxLivy1a-yUfg8/edit"
+      "url": "https://docs.google.com/presentation/d/1apK1uKENDDn209ybVeyD5kVKXgQOi6bYcJ5vLuixQHE/edit"
     },
     {
       "tag": "ALL",
