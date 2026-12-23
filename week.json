@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "weekOf": "2026-12-21",
   "deck": "https://docs.google.com/presentation/d/1apK1uKENDDn209ybVeyD5kVKXgQOi6bYcJ5vLuixQHE/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -786,6 +786,32 @@
       "text": "Squash",
       "adult": true,
       "note": "It's New Year's Eve and there's no school — squash is still on the calendar, but check with a grown-up that it's really on."
+    },
+    {
+      "date": "2027-01-04",
+      "time": "15:00",
+      "until": "16:00",
+      "text": "6th Dimension",
+      "note": "6th grade choir. First day back after winter break."
+    },
+    {
+      "date": "2027-01-06",
+      "time": "19:00",
+      "until": "20:00",
+      "text": "Piano"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "15:00",
+      "until": "16:00",
+      "text": "6th Dimension",
+      "note": "6th grade choir."
+    },
+    {
+      "date": "2027-01-07",
+      "time": "17:30",
+      "until": "18:30",
+      "text": "Squash"
     }
   ],
   "items": [
@@ -3544,9 +3570,9 @@
       "note": "From the team deck's January calendar."
     },
     {
-      "date": "2027-01-15",
-      "text": "Science — Unit 2 Assessment",
-      "note": "From the “looking ahead” line on the week-of-12/7 deck. The January calendar in the week-of-12/21 deck leaves 1/15 blank, so check with Mrs. Vocke."
+      "date": "2027-01-14",
+      "text": "Science — Unit 2 Summative",
+      "note": "The team deck's January calendar now lists it Thu 1/14. An earlier deck said Fri 1/15, so check with Mrs. Vocke."
     }
   ],
   "running": [],
