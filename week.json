@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-29",
   "weekOf": "2026-12-21",
   "deck": "https://docs.google.com/presentation/d/1apK1uKENDDn209ybVeyD5kVKXgQOi6bYcJ5vLuixQHE/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -809,6 +809,42 @@
     },
     {
       "date": "2027-01-07",
+      "time": "17:30",
+      "until": "18:30",
+      "text": "Squash"
+    },
+    {
+      "date": "2027-01-11",
+      "time": "15:00",
+      "until": "16:00",
+      "text": "6th Dimension",
+      "note": "6th grade choir."
+    },
+    {
+      "date": "2027-01-13",
+      "time": "19:00",
+      "until": "20:00",
+      "text": "Concert",
+      "adult": true,
+      "note": "Your concert is at 7:00. The calendar doesn't say if it's band or choir, so check with a grown-up what to wear and bring. Piano is on the calendar at the same time."
+    },
+    {
+      "date": "2027-01-13",
+      "time": "19:00",
+      "until": "20:00",
+      "text": "Piano",
+      "adult": true,
+      "note": "Same time as your concert — check with a grown-up whether piano is moving."
+    },
+    {
+      "date": "2027-01-14",
+      "time": "15:00",
+      "until": "16:00",
+      "text": "6th Dimension",
+      "note": "6th grade choir."
+    },
+    {
+      "date": "2027-01-14",
       "time": "17:30",
       "until": "18:30",
       "text": "Squash"
@@ -3588,7 +3624,8 @@
     "2026-12-29": "Winter Recess",
     "2026-12-30": "Winter Recess",
     "2026-12-31": "Winter Recess",
-    "2027-01-01": "Winter Recess"
+    "2027-01-01": "Winter Recess",
+    "2027-01-18": "MLK Jr. Day"
   },
   "open": [
     {
