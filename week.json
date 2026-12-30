@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "weekOf": "2026-12-21",
   "deck": "https://docs.google.com/presentation/d/1apK1uKENDDn209ybVeyD5kVKXgQOi6bYcJ5vLuixQHE/edit",
   "archive": "https://docs.google.com/document/d/1smWbYjBZx9auMdju2WeKwZ0Fy4kii8adl2c0ox9x1L4/edit",
@@ -772,6 +772,13 @@
       "text": "Squash",
       "adult": true,
       "note": "It's Christmas Eve and there's no school — squash is still on the calendar, but check with a grown-up that it's really on."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:00",
+      "until": "16:00",
+      "text": "Squash",
+      "note": "Start getting ready at 2:30. Piano is later, at 7:00."
     },
     {
       "date": "2026-12-30",
